@@ -53,6 +53,7 @@ def mark_task_as_complete(index, tasks=tasks):
         # No tasks exist to mark as complete.
         print("No tasks available.")
         return  # Stop executing this function.
+    index -= 1
 
     # Check whether the provided index exists in the list.
     # The index must be greater than or equal to 0
